@@ -5,7 +5,7 @@
 
 Official implementation of **ZeroKey: Point-Level Reasoning and Zero-Shot 3D Keypoint Detection from Large Language Models**
 
-**[Bingchen Gong](https://s2.hk/)<sup>1</sup>, [Diego Gomez](https://www.lix.polytechnique.fr/~gomez/)<sup>1</sup>, [Abdullah Hamdi](https://abdullahamdi.com/)<sup>2</sup>, [Abdelrahman Eldesokey](https://abdo-eldesokey.github.io/)<sup>3</sup>, [Ahmed Abdelreheem](https://samir55.github.io/)<sup>3</sup>, [Peter Wonka](https://peterwonka.net/)<sup>3</sup>, [Maks Ovsjanikov](https://www.lix.polytechnique.fr/~maks/)<sup>1</sup>**
+**[Bingchen Gong](https://bing.paris/)<sup>1</sup>, [Diego Gomez](https://www.lix.polytechnique.fr/~gomez/)<sup>1</sup>, [Abdullah Hamdi](https://abdullahamdi.com/)<sup>2</sup>, [Abdelrahman Eldesokey](https://abdo-eldesokey.github.io/)<sup>3</sup>, [Ahmed Abdelreheem](https://samir55.github.io/)<sup>3</sup>, [Peter Wonka](https://peterwonka.net/)<sup>3</sup>, [Maks Ovsjanikov](https://www.lix.polytechnique.fr/~maks/)<sup>1</sup>**
 
 <sup>1</sup>École Polytechnique, <sup>2</sup>University of Oxford, <sup>3</sup>KAUST
 
